@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Čeština pro cizince | Niki - Soukromé lekce</title>
+    <meta name="description" content="Naučte se česky s osobním přístupem. Soukromé lekce češtiny pro cizince všech úrovní.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigace -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">Č</span>
+                <span class="logo-text">eština s Niki</span>
+            </a>
+            <button class="nav-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#o-mne">O mně</a></li>
+                <li><a href="#metoda">Jak učím</a></li>
+                <li><a href="#cenik">Ceník</a></li>
+                <li><a href="#kontakt" class="btn-nav">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero sekce -->
+    <header class="hero">
+        <div class="hero-bg">
+            <div class="floating-letters">
+                <span class="letter" style="--delay: 0s; --x: 10%; --y: 20%;">Á</span>
+                <span class="letter" style="--delay: 1s; --x: 85%; --y: 15%;">Č</span>
+                <span class="letter" style="--delay: 2s; --x: 75%; --y: 70%;">Ř</span>
+                <span class="letter" style="--delay: 0.5s; --x: 20%; --y: 75%;">Ž</span>
+                <span class="letter" style="--delay: 1.5s; --x: 50%; --y: 10%;">Ě</span>
+                <span class="letter" style="--delay: 2.5s; --x: 90%; --y: 50%;">Š</span>
+                <span class="letter" style="--delay: 3s; --x: 5%; --y: 50%;">Ů</span>
+            </div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle">Vítejte na cestě k novému jazyku</p>
+            <h1 class="hero-title">
+                <span class="title-line">Čeština</span>
+                <span class="title-line accent">pro cizince</span>
+            </h1>
+            <p class="hero-desc">Osobní přístup. Skutečné výsledky. Radost z učení.</p>
+            <div class="hero-social-proof">
+                <div class="social-proof-badge">
+                    <span class="proof-number">150+</span>
+                    <span class="proof-text">spokojených studentů</span>
+                </div>
+                <div class="mini-testimonial">
+                    <p>"Nejlepší lektorka češtiny, jakou jsem měla!"</p>
+                    <span class="mini-author">— Anna, Německo</span>
+                </div>
+            </div>
+            <div class="hero-cta">
+                <a href="#kontakt" class="btn btn-primary">Začněte se učit</a>
+                <a href="#metoda" class="btn btn-secondary">Proč právě já</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-placeholder" id="hero-image">
+                <img src="images/hero-welcome.png" alt="Vítejte - učení češtiny">
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- Reference - hned pod hero -->
+    <section id="reference" class="section references-mini">
+        <div class="container">
+            <div class="references-mini-grid">
+                <div class="ref-mini-card">
+                    <p class="ref-quote">"Díky Niki jsem za 6 měsíců složila zkoušku A2. Její metoda je skvělá!"</p>
+                    <div class="ref-author">
+                        <span class="ref-name">Olena M.</span>
+                        <span class="ref-country">Ukrajina</span>
+                    </div>
+                </div>
+                <div class="ref-mini-card">
+                    <p class="ref-quote">"Finally a teacher who makes Czech grammar understandable. Highly recommend!"</p>
+                    <div class="ref-author">
+                        <span class="ref-name">Thomas B.</span>
+                        <span class="ref-country">Německo</span>
+                    </div>
+                </div>
+                <div class="ref-mini-card">
+                    <p class="ref-quote">"Lekce jsou zábavné a praktické. Teď už se nebojím mluvit česky v práci."</p>
+                    <div class="ref-author">
+                        <span class="ref-name">Maria S.</span>
+                        <span class="ref-country">Španělsko</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pro koho je kurz určen -->
+    <section id="pro-koho" class="section target-audience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Pro koho</span>
+                <h2 class="section-title">Je kurz pro vás?</h2>
+                <p class="section-desc">Pomáhám cizincům ze všech koutů světa, kteří chtějí skutečně ovládnout češtinu.</p>
+            </div>
+            <div class="audience-grid">
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 21h18M9 8h10M9 12h10M9 16h10M5 8h.01M5 12h.01M5 16h.01"/>
+                        </svg>
+                    </div>
+                    <h3>Úplní začátečníci</h3>
+                    <p>Nikdy jste se češtinu neučili? Začneme od základů a postupně budete mluvit.</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Pokročilí (A1-C1)</h3>
+                    <p>Máte základy, ale chcete se zlepšit? Posuneme vaši češtinu na vyšší úroveň.</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                        </svg>
+                    </div>
+                    <h3>Expati a pracující</h3>
+                    <p>Pracujete v Česku a potřebujete komunikovat s kolegy nebo klienty česky.</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                    </div>
+                    <h3>Studenti</h3>
+                    <p>Chystáte se studovat na české univerzitě nebo potřebujete zkoušku k pobytu.</p>
+                </div>
+            </div>
+            <div class="nationalities">
+                <p class="nationalities-label">Učím studenty z:</p>
+                <div class="nationalities-list">
+                    <span>Ukrajiny</span><span>Ruska</span><span>Německa</span><span>USA</span>
+                    <span>Vietnamu</span><span>Číny</span><span>Španělska</span><span>Itálie</span>
+                    <span>a dalších 15+ zemí</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- O mně -->
+    <section id="o-mne" class="section about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="image-placeholder" id="about-image">
+                            <img src="images/niki-cartoon.jpg" alt="Niki - lektorka češtiny">
+                        </div>
+                    </div>
+                    <div class="experience-badge">
+                        <span class="exp-number">5+</span>
+                        <span class="exp-text">let praxe</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-label">O mně</span>
+                    <h2 class="section-title">Ahoj, jsem Niki</h2>
+                    <p class="about-lead">
+                        Učení jazyků je moje vášeň a čeština je jazyk, který miluji sdílet s ostatními.
+                    </p>
+                    <p class="about-text">
+                        Vystudovala jsem bohemistiku na Univerzitě Karlově a od té doby se věnuji
+                        výuce češtiny pro cizince. Za dobu své praxe jsem pomohla desítkám studentů
+                        z celého světa – od úplných začátečníků až po pokročilé, kteří se připravovali
+                        na zkoušky k trvalému pobytu nebo ke studiu na české univerzitě.
+                    </p>
+                    <p class="about-text">
+                        Věřím, že každý člověk má svůj vlastní styl učení. Proto přizpůsobuji
+                        lekce individuálním potřebám a cílům každého studenta. Neučím jenom
+                        gramatiku – učím vás komunikovat, rozumět české kultuře a cítit se
+                        v Česku jako doma.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">100+</span>
+                            <span class="stat-label">spokojených studentů</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">zemí původu</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">A1-C1</span>
+                            <span class="stat-label">všechny úrovně</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jak učím -->
+    <section id="metoda" class="section method">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Moje metoda</span>
+                <h2 class="section-title">Jak probíhají lekce</h2>
+                <p class="section-desc">
+                    Kombinuji tradiční výuku s moderními metodami. Každá lekce je šitá na míru.
+                </p>
+            </div>
+            <div class="method-grid">
+                <div class="method-card">
+                    <div class="method-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Komunikativní přístup</h3>
+                    <p>Od první lekce mluvíte česky. Gramatiku se učíte přirozeně, v kontextu reálných situací.</p>
+                </div>
+                <div class="method-card">
+                    <div class="method-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3>Flexibilní rozvrh</h3>
+                    <p>Online nebo osobně v Praze. Lekce přizpůsobím vašemu pracovnímu rozvrhu.</p>
+                </div>
+                <div class="method-card">
+                    <div class="method-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <path d="M14 2v6h6"/>
+                            <path d="M16 13H8"/>
+                            <path d="M16 17H8"/>
+                            <path d="M10 9H8"/>
+                        </svg>
+                    </div>
+                    <h3>Vlastní materiály</h3>
+                    <p>Připravuji materiály podle vašich zájmů – od běžné konverzace po odbornou slovní zásobu.</p>
+                </div>
+                <div class="method-card">
+                    <div class="method-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <h3>Jasné cíle</h3>
+                    <p>Společně stanovíme cíle a pravidelně sledujeme váš pokrok. Žádné ztracené lekce.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ceník -->
+    <section id="cenik" class="section pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Ceník</span>
+                <h2 class="section-title">Vyberte si, co vám vyhovuje</h2>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Zkušební lekce</h3>
+                        <p class="pricing-desc">Ideální pro začátek</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price">250 Kč</span>
+                        <span class="duration">/ 30 min</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Seznámení a analýza úrovně</li>
+                        <li>Stanovení cílů</li>
+                        <li>Ukázka metody výuky</li>
+                        <li>Bez závazků</li>
+                    </ul>
+                    <a href="#kontakt" class="btn btn-outline">Rezervovat</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Nejoblíbenější</div>
+                    <div class="pricing-header">
+                        <h3>Individuální lekce</h3>
+                        <p class="pricing-desc">Osobní přístup 1:1</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price">500 Kč</span>
+                        <span class="duration">/ 60 min</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>100% přizpůsobeno vám</li>
+                        <li>Vlastní materiály</li>
+                        <li>Domácí úkoly a zpětná vazba</li>
+                        <li>Online nebo osobně</li>
+                        <li>Flexibilní přesouvání</li>
+                    </ul>
+                    <a href="#kontakt" class="btn btn-primary">Začít</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Balíček 10 lekcí</h3>
+                        <p class="pricing-desc">Ušetřete 10%</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price">4 500 Kč</span>
+                        <span class="duration">/ 10× 60 min</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Vše z individuální lekce</li>
+                        <li>Cenové zvýhodnění</li>
+                        <li>Platnost 3 měsíce</li>
+                        <li>Pravidelný pokrok</li>
+                    </ul>
+                    <a href="#kontakt" class="btn btn-outline">Koupit balíček</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recenze -->
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Reference</span>
+                <h2 class="section-title">Co říkají studenti</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Niki je skvělá učitelka! Díky ní jsem za půl roku zvládla zkoušku A2 a teď už se domluvím v práci i v obchodě. Lekce jsou zábavné a vždy přizpůsobené tomu, co právě potřebuji."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div class="author-info">
+                            <span class="author-name">Marina K.</span>
+                            <span class="author-country">Ukrajina</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"I was nervous about learning Czech - everyone said it's impossible. But Niki made it feel natural. Her patience and creative methods helped me finally understand those scary declensions!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">J</div>
+                        <div class="author-info">
+                            <span class="author-name">James T.</span>
+                            <span class="author-country">USA</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Profesionální přístup a příjemná atmosféra. Niki rozumí tomu, s čím se cizinci v češtině trápí, a umí to skvěle vysvětlit. Doporučuji všem kolegům v práci."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">P</div>
+                        <div class="author-info">
+                            <span class="author-name">Pavel N.</span>
+                            <span class="author-country">Rusko</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Magnet -->
+    <section class="section lead-magnet">
+        <div class="container">
+            <div class="lead-magnet-box">
+                <div class="lead-magnet-content">
+                    <span class="lead-magnet-badge">Zdarma ke stažení</span>
+                    <h2 class="lead-magnet-title">50 základních frází pro každodenní komunikaci</h2>
+                    <p class="lead-magnet-desc">Stáhněte si PDF s nejdůležitějšími frázemi, které budete potřebovat v obchodě, u lékaře nebo v práci. S výslovností a příklady použití.</p>
+                    <ul class="lead-magnet-features">
+                        <li>50 praktických frází s překladem</li>
+                        <li>Fonetický přepis výslovnosti</li>
+                        <li>Příklady z reálných situací</li>
+                    </ul>
+                </div>
+                <div class="lead-magnet-form">
+                    <form id="leadMagnetForm">
+                        <div class="form-group">
+                            <input type="email" placeholder="Váš email" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Stáhnout zdarma</button>
+                        <p class="form-note">Žádný spam. Pouze užitečný obsah pro vaše učení.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Časté dotazy</span>
+                <h2 class="section-title">Máte otázky?</h2>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Jak probíhá první lekce?</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>První lekce je seznamovací (30 minut za zvýhodněnou cenu). Probereme vaše cíle, otestuji vaši úroveň a ukážu vám, jak budou lekce vypadat. Není to žádný závazek – pokud vám nesedneme, nic se neděje.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Učíte online nebo osobně?</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Obojí! Online lekce probíhají přes Zoom nebo Google Meet. Osobní lekce jsou možné v Praze (centrum nebo Vinohrady). Většina studentů preferuje online kvůli flexibilitě.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Jak dlouho trvá naučit se česky?</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Záleží na vašich cílech a intenzitě. Pro základní komunikaci (A2) počítejte s 3-6 měsíci při 2 lekcích týdně. Pro plynulou konverzaci (B2) je to obvykle 1-2 roky. Ale každý student je jiný!</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Co když musím lekci zrušit?</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Stačí mi dát vědět 24 hodin předem a lekci přesuneme na jiný termín bez poplatku. Chápu, že život je nepředvídatelný.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Připravíte mě na zkoušku k trvalému pobytu?</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ano! Mám zkušenosti s přípravou na zkoušku A1 pro trvalý pobyt i na vyšší úrovně. Projdeme si formát zkoušky, procvičíme typické úlohy a budete připraveni.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kvalifikace -->
+    <section id="kvalifikace" class="section qualifications">
+        <div class="container">
+            <div class="qualifications-grid">
+                <div class="qualifications-content">
+                    <span class="section-label">Kvalifikace</span>
+                    <h2 class="section-title">Proč mi můžete věřit</h2>
+                    <p class="qualifications-desc">Výuka jazyků není jen o znalostech, ale i o metodice a zkušenostech. Tady je můj background:</p>
+                    <ul class="qualifications-list">
+                        <li>
+                            <div class="qual-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                            </div>
+                            <div class="qual-text">
+                                <h4>Mgr. v oboru Bohemistika</h4>
+                                <p>Filozofická fakulta, Univerzita Karlova</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="qual-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+                            </div>
+                            <div class="qual-text">
+                                <h4>Certifikát pro výuku češtiny jako cizího jazyka</h4>
+                                <p>Ústav jazykové a odborné přípravy UK</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="qual-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                            </div>
+                            <div class="qual-text">
+                                <h4>5+ let aktivní praxe</h4>
+                                <p>Přes 150 spokojených studentů z 15+ zemí</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="qual-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                            </div>
+                            <div class="qual-text">
+                                <h4>Pravidelné vzdělávání</h4>
+                                <p>Účast na workshopech a konferencích o výuce jazyků</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="qualifications-image">
+                    <div class="image-placeholder">
+                        <span class="placeholder-text">Certifikáty / Diplom</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section id="kontakt" class="section contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-label">Kontakt</span>
+                    <h2 class="section-title">Pojďme se spojit</h2>
+                    <p class="contact-desc">
+                        Máte zájem o lekce nebo se chcete na něco zeptat?
+                        Napište mi a ozvu se vám do 24 hodin.
+                    </p>
+                    <div class="contact-methods">
+                        <a href="mailto:niki@example.com" class="contact-method">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">niki@example.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:+420123456789" class="contact-method">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Telefon</span>
+                                <span class="contact-value">+420 123 456 789</span>
+                            </div>
+                        </a>
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Lokalita</span>
+                                <span class="contact-value">Praha / Online</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Jméno</label>
+                            <input type="text" id="name" name="name" required placeholder="Vaše jméno">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="vas@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="level">Vaše úroveň češtiny</label>
+                            <select id="level" name="level">
+                                <option value="">Vyberte úroveň</option>
+                                <option value="zacatecnik">Úplný začátečník</option>
+                                <option value="a1">A1 - Základy</option>
+                                <option value="a2">A2 - Mírně pokročilý</option>
+                                <option value="b1">B1 - Středně pokročilý</option>
+                                <option value="b2">B2 - Pokročilý</option>
+                                <option value="c1">C1 - Velmi pokročilý</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Zpráva</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Napište mi o svých cílech nebo se na cokoliv zeptejte..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Odeslat zprávu</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">Č</span>
+                        <span class="logo-text">eština s Niki</span>
+                    </a>
+                    <p>Pomáhám cizincům objevovat krásu českého jazyka od roku 2019.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#o-mne">O mně</a>
+                    <a href="#metoda">Jak učím</a>
+                    <a href="#cenik">Ceník</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="#kontakt">Kontakt</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Čeština s Niki. Všechna práva vyhrazena.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
